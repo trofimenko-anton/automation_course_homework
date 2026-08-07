@@ -1,3 +1,7 @@
-pytest 9.0.3
-
+pytest~=9.1.1
+python-dotenv
 flake8  # Линтер для проверки стиля кода
+sqlalchemy
+psycopg2-binary
+selenium
+allure-pytest

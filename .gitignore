@@ -220,3 +220,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+**/allure-results/
+lesson_10/allure-results/
+allure-report
